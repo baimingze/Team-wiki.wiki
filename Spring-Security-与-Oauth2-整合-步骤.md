@@ -1,4 +1,4 @@
-http://blog.csdn.net/monkeyking1987/article/details/16828059
+原文地址：   http://blog.csdn.net/monkeyking1987/article/details/16828059
 
 spring-security-oauth2的项目地址为 https://github.com/spring-projects/spring-security-oauth/tree/master/spring-security-oauth2
 
